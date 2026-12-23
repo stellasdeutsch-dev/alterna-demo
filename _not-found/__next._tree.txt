@@ -2,4 +2,4 @@
 :HL["/alterna-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"58S2LSQHXBTNsByMTpJdl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Cx1X8Ti9SVezO3tP-sdd2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
