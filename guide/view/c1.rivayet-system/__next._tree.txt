@@ -1,8 +1,8 @@
 :HL["/alterna-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/alterna-demo/_next/static/chunks/3_x6aur40trc5.css","style"]
+:HL["/alterna-demo/_next/static/chunks/28jw27fbpb12p.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"id","t":"d","k":"c1.rivayet-system","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"view","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"guide","h":96,"c":"$Q2"}]]
-0:{"b":"6sykZ0CUWb7bqNuqsWEy7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"M01Y54BvDLmKvEzANHiWy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
