@@ -1,8 +1,8 @@
 :HL["/alterna-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/alterna-demo/en/_next/static/chunks/1njsmodur6zrc.css","style"]
+:HL["/alterna-demo/en/_next/static/chunks/1_jkm1x-0t-8i.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"id","t":"d","k":"v.b1.verb-building","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"view","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"guide","h":96,"c":"$Q2"}]]
-0:{"b":"WxhotwG21CVG2RJVVPS9M","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ieD1AG7HEtf422y2f8GzA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
