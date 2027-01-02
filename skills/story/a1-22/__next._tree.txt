@@ -1,0 +1,8 @@
+:HL["/alterna-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/alterna-demo/_next/static/chunks/1njsmodur6zrc.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"a1-22","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"story","h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"skills","h":131168,"c":"$Q2"}]]
+0:{"b":"izFE4Htcr-wqlamUzJi9J","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
